@@ -131,7 +131,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "zynno.de",
         "style": "filled"
       },
       {
@@ -140,6 +140,7 @@
         "url": "",
         "style": "tonal"
       }
-    ]
+    ],
+    "card": false
   }
 }
