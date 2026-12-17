@@ -118,20 +118,12 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
-      {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://discord.gg/GcPCwzUHUX"
       }
     ],
-    "variant": "chip",
-    "fill": "tonal",
+    "variant": "icon",
+    "fill": "outlined",
     "card": true
   },
   "buttons": {
