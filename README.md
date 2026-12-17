@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Crackhead-gsk/hermes-ptero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hermes-ptero-dark.svg"><img src="assets/project-hermes-ptero-light.svg" width="49%" alt="hermes-ptero"></picture></a>&nbsp;<a href="https://github.com/Crackhead-gsk/Crushh3ad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-crushh3ad-dark.svg"><img src="assets/project-crushh3ad-light.svg" width="49%" alt="Crushh3ad"></picture></a>
-
-<a href="https://github.com/Crackhead-gsk/Bot-panel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-bot-panel-dark.svg"><img src="assets/project-bot-panel-light.svg" width="49%" alt="Bot-panel"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
